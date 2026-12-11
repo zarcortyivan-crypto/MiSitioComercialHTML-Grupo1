@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro - ImpulsoFit</title>
+</head>
+<body>
+    <header>
+        <img src="img/logo.jpeg" alt="ImpulsoFit Logo" 
+        width="150" height="150">
+        <h1>ImpulsoFit</h1>
+        <p>Tienda de artículos deportivos</p>
+        <nav> 
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="registro.html">Registro</a></li>
+            </ul>
+        </nav>
+        
+    </header>
+    <main> 
+        <section>
+            <h2>Registro de usuario</h2>
+            <p>Formulario de registro de usuario:</p>
+            <form action="#" method="get">
+                <p><label for="nombres">Nombres:</label>
+                <input type="text" id="nombres" name="nombres" required></p>
+                <p><label for="apellidos">Apellidos:</label>
+                <input type="text" id="apellidos" name="apellidos" required></p>
+                <p><label for="correo">Correo electrónico:</label>
+                <input type="email" id="correo" name="correo" required></p>
+                <p><label for="edad">Edad:</label>
+                <input type="number" id="edad" name="edad" min="18" max="100"></p>
+                <p><label for="telefono">Teléfono:</label>
+                <input type="tel" id="telefono" name="telefono"></p>
+                <p><label for="clave">Contraseña (mínimo 8 caracteres):</label>
+                <input type="password" id="clave" name="clave" required minlength="8"></p>
+                <p><label for="fecha">Fecha de nacimiento:</label>
+                <input type="date" id="fecha" name="fecha"></p>
+                <p><label for="categoria">Categoría de interés:</label>
+                <select id="categoria" name="categoria">
+                    <option value="calzado">Calzado deportivo</option>
+                    <option value="ropa">Ropa deportiva</option>
+                    <option value="accesorios">Accesorios</option>
+                </select></p>
+                <fieldset>
+                    <legend>Género</legend>
+                    <input type="radio" id="g-f" name="genero" value="femenino">
+                    <label for="g-f">Femenino</label>
+                    <input type="radio" id="g-m" name="genero" value="masculino">
+                    <label for="g-m">Masculino</label>
+                    <input type="radio" id="g-n" name="genero" value="no-indica" checked>
+                    <label for="g-n">Prefiero no indicarlo</label>
+                </fieldset>
+                <p><label for="comentarios">Comentarios:</label><br>
+                <textarea id="comentarios" name="comentarios" rows="4" cols="40"></textarea></p>
+                <p><input type="checkbox" id="terminos" name="terminos" required>
+                <label for="terminos">Acepto los términos y condiciones</label></p>
+                <p><button type="submit">Registrar</button>
+                <button type="reset">Limpiar</button></p>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p> 
+           © 2026 ImpulsoFit - Negocio ficticio con fines educativos. 
+        </p>
+    </footer>
+</body>
+</html>
